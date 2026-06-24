@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foto Surpresa</title>
+    <style>
+        body {
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            brackground: #f0f0f0;
+        }
+
+        img {
+            max-width: 95%;
+            max-height: 95vh;
+        }
+    </style>
+</head>
+<body>
+
+<img id="foto" alt="Foto Sorteada">
+
+<script>
+const fotos = [
+    "foto1.jpg",
+    "foto2.jpg",
+    "foto3.jpg",
+    "foto4.jpg"
+];
+
+const sorteada = fotos[Math.floor(Math.random() * fotos.length)];
+
+document.getElementById("foto").src = sorteada;
+</script>
+
+</body>
+</html>
